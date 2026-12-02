@@ -1,12 +1,12 @@
 {
   "ano": 2026,
-  "atualizadoEm": "2026-11-30T21:57:22.537Z",
+  "atualizadoEm": "2026-12-02T06:31:51.070Z",
   "totalSenadores": 81,
   "votacoesNominais": 74,
   "medias": {
     "presenca": 88.4,
     "votacoes": 73.9,
-    "gastos": 337909,
-    "proposicoes": 13.5
+    "gastos": 337871.7,
+    "proposicoes": 13.6
   }
 }
