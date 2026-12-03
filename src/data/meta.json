@@ -1,13 +1,13 @@
 {
   "ano": 2026,
-  "atualizadoEm": "2026-12-02T06:31:12.034Z",
+  "atualizadoEm": "2026-12-03T10:58:10.104Z",
   "totalDeputados": 513,
-  "sessoesPlenario": 86,
-  "votacoesNominais": 138,
+  "sessoesPlenario": 87,
+  "votacoesNominais": 143,
   "medias": {
     "presenca": 94,
     "votacoes": 80.4,
-    "gastos": 311065.2,
-    "proposicoes": 16.5
+    "gastos": 313083.4,
+    "proposicoes": 16.6
   }
 }
