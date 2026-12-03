@@ -4,9 +4,11 @@
 name: Coletar dados
 
 on:
-  schedule:
-    - cron: "0 9 * * *" # 06:00 em Brasília
-  workflow_dispatch:
+  # Agendamento diário PAUSADO: cada commit de dados gerava um deploy novo na Vercel.
+  # Para voltar a rodar todo dia, descomente as duas linhas abaixo.
+  # schedule:
+  #   - cron: "0 9 * * *" # 06:00 em Brasília
+  workflow_dispatch: # continua dando para rodar na mão: aba Actions > Coletar dados > Run workflow
 
 permissions:
   contents: write
